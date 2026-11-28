@@ -234,23 +234,23 @@ export const careerNodes: CareerNode[] = [
   },
   {
     id: "dark-hub",
-    title: "Dark Hub.dev",
+    title: "Dark Hub",
     category: "project",
     epoch: "architect",
     timeline: "2026.06 — PRESENT",
     summary:
-      "An ongoing exploration of how product thinking, engineering, and brand work can share a clearer workflow. It is a space for experiments, not a public product or agency claim.",
+      "The studio site for Dark Hub, the small web studio I run: bilingual EN/AR marketing pages, published service pricing, delivered work, a markdown blog with an owner-only editor, and a single quote form.",
     impactMetrics: [
-      "Exploring a connected workflow for planning and building",
-      "No public release or client work yet",
+      "Live bilingual site (EN/AR) at darkhub.dev",
+      "Blog, owner dashboard, and quote requests in one Next.js app",
     ],
     architectureDecisions: [
       "Keep product, engineering, and brand decisions connected",
-      "Separate exploration from shipped products",
+      "Read both languages from one content dictionary instead of duplicating pages",
     ],
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "Clerk", "Resend"],
     actionLinks: {
-      caseStudyUrl: "/lab/dark-hub-dev",
+      caseStudyUrl: "/projects/dark-hub",
     },
     x: 910,
     y: 250,

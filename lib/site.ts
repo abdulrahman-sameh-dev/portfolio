@@ -538,28 +538,51 @@ export const siteConfig = {
         { value: "25", label: "Records per page with simple pagination" },
       ],
     },
+    {
+      slug: "dark-hub",
+      title: "Dark Hub",
+      status: "Live",
+      description:
+        "The studio site for the small web studio I run: bilingual EN/AR marketing pages, published service pricing, delivered work, a markdown blog with an owner-only editor, and one quote form.",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "Clerk", "Resend"],
+      size: "large",
+      image: "/assets/Projects/Darkhub.png",
+      datePublished: "2026-11-27",
+      url: {
+        liveDemo: "https://darkhub.dev",
+      },
+      overview:
+        "Dark Hub is the studio I run for small businesses: new sites, fixes to old systems, and automation. The site is its sales front, so I designed and built it end to end: services with published starting prices, a work page for delivered projects, an about page, a blog, and a single quote request form. The whole interface is bilingual (English and Arabic) from one content source, and the owner area covers publishing posts, reading enquiries, and account settings.",
+      problem:
+        "A studio site has to answer three questions without a sales call: what you build, what it costs, and what you have actually shipped. Most small-business sites answer none of them, and a site that only works in English cuts off half the market in Egypt. The site also had to be something I could run alone, without a separate CMS or a paid back end.",
+      architecture: {
+        summary:
+          "A single Next.js App Router application on Vercel. Marketing pages, the blog, and the owner area share one TypeScript codebase and one Tailwind design system; every visible string is read from a single EN/AR dictionary so the two languages cannot drift. Content and quote requests live in MongoDB Atlas. Clerk handles sign-in for the owner-only admin, dashboard, and profile routes, so there is no bespoke password handling. Resend sends contact, newsletter, and site mail from one verified domain, and Cloudflare manages DNS.",
+        stack: [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "MongoDB Atlas",
+          "Clerk",
+          "Resend",
+          "Vercel",
+        ],
+      },
+      challenges: [
+        "Keeping English and Arabic in sync from one dictionary instead of duplicated page trees",
+        "Giving the owner a publishing flow (markdown editor, dashboard, enquiries) without adding a separate CMS",
+        "Routing contact, newsletter, and transactional mail through one verified sending domain",
+        "Writing pricing that stays honest about scope: published starting prices, fixed quotes after a call",
+      ],
+      metrics: [
+        { value: "EN / AR", label: "Fully bilingual site from one content source" },
+        { value: "5", label: "Published services with starting prices" },
+        { value: "Live", label: "Marketing site, blog, and owner dashboard in production" },
+      ],
+    },
   ] as Project[],
   lab: [
-    {
-      slug: "dark-hub-dev",
-      title: "Dark Hub.dev",
-      type: "Product + Engineering Exploration",
-      status: "In Progress",
-      description:
-        "An ongoing exploration of a focused workflow for product thinking, engineering, and brand work.",
-      details: [
-        "Dark Hub.dev is a space for experiments around planning, building, and presenting digital work with more care than a template-driven workflow.",
-        "It is not a public product or agency claim. There is no live release, no client work, and no finished service to evaluate.",
-      ],
-      notes: [
-        "Exploring how product decisions and engineering decisions can live in one place",
-        "Testing structures for clearer scope, milestones, and handoff",
-        "Not public yet",
-      ],
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-      image: "/assets/Projects/Darkhub.png",
-      datePublished: "2026-01-15",
-    },
     {
       slug: "zitsy-local-brand",
       title: "Zitsy Local Brand Exploration",
