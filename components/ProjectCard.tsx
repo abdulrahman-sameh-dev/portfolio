@@ -64,44 +64,44 @@ const ProjectCard = ({ project }: ProjectProps) => {
               </span>
             ))}
           </div>
+
+          <div className="flex flex-wrap justify-end gap-2">
+            <Link href={caseStudyHref} aria-label={`Read the ${project.title} case study`}>
+              <Button className="text-white bg-linear-30 cursor-pointer from-indigo-700 to-indigo-400 border-0">
+                Case Study
+                <ArrowUpRightIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
+              </Button>
+            </Link>
+
+            {liveDemoHref && (
+              <Link
+                href={liveDemoHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Open the ${project.title} live demo in a new tab`}
+              >
+                <Button className="bg-white/0 text-white cursor-pointer border border-indigo-300/40">
+                  Live Demo
+                  <ArrowUpRightIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
+                </Button>
+              </Link>
+            )}
+
+            {project.url?.github && (
+              <Link
+                href={project.url.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`View the ${project.title} source code on GitHub`}
+              >
+                <Button className="bg-white/0 text-white cursor-pointer border border-indigo-300/40">
+                  GitHub
+                  <GithubIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
+                </Button>
+              </Link>
+            )}
+          </div>
         </div>
-      </div>
-
-      <div className="relative z-30 mt-6 flex flex-wrap justify-end gap-2">
-        <Link href={caseStudyHref} aria-label={`Read the ${project.title} case study`}>
-          <Button className="text-white bg-linear-30 cursor-pointer from-indigo-700 to-indigo-400 border-0">
-            Case Study
-            <ArrowUpRightIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
-          </Button>
-        </Link>
-
-        {liveDemoHref && (
-          <Link
-            href={liveDemoHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Open the ${project.title} live demo in a new tab`}
-          >
-            <Button className="bg-white/0 text-white cursor-pointer border border-indigo-300/40">
-              Live Demo
-              <ArrowUpRightIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
-            </Button>
-          </Link>
-        )}
-
-        {project.url?.github && (
-          <Link
-            href={project.url.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`View the ${project.title} source code on GitHub`}
-          >
-            <Button className="bg-white/0 text-white cursor-pointer border border-indigo-300/40">
-              GitHub
-              <GithubIcon aria-hidden="true" className="w-5 h-5 mt-0.5 text-indigo-50" />
-            </Button>
-          </Link>
-        )}
       </div>
     </motion.div>
   );
