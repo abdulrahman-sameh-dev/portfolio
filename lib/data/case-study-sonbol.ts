@@ -19,10 +19,19 @@ export const sonbolCaseStudy: {
   title: string;
   subtitle: string;
   summary: string;
+  status: string;
+  tags: string[];
+  highlights: [string, string];
   sections: CaseStudySection[];
 } = {
   slug: "sonbol",
   title: "Sonbol (سُنبُل)",
+  status: "Live MVP",
+  tags: ["Next.js", "TypeScript", "PostgreSQL", "PGlite", "Neon"],
+  highlights: [
+    "Trust enforced in code: gate G3 makes independent engineer approval a database-backed invariant, not a team policy.",
+    "Bilingual farmer flow with no accounts: tracking code, shareable status link, WhatsApp share and printable receipt.",
+  ],
   subtitle:
     "Designing and shipping a farmer-facing service MVP in 48 hours — a gated case pipeline where no recommendation reaches a farmer without an independent engineer's approval.",
   summary:

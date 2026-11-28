@@ -69,10 +69,19 @@ export const firstOnwHrCaseStudy: {
   title: string;
   subtitle: string;
   summary: string;
+  status: string;
+  tags: string[];
+  highlights: [string, string];
   sections: CaseStudySection[];
 } = {
   slug: "first-onw-hr",
   title: "First Onw HR",
+  status: "Production",
+  tags: ["Laravel 12", "PHP 8", "MySQL", "Blade", "Eloquent"],
+  highlights: [
+    "Fully re-engineered stateless-first: sessions, cache & queues moved out of the filesystem onto the shared MySQL store.",
+    "Hybrid Vercel build graph — PHP lambda for dynamics, CDN edge for assets — configured manually in vercel.json.",
+  ],
   subtitle:
     "Re-architecting a traditional Eloquent/CRUD monolith for AWS Lambda — where every framework default that assumed a persistent filesystem had to be deliberately re-engineered.",
   summary:

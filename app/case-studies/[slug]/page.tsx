@@ -229,12 +229,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
               {study.title}
             </h1>
             <span className="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border border-indigo-500/30 bg-indigo-500/10 text-indigo-400">
-              Production
+              {study.status}
             </span>
           </div>
           <p className="max-w-2xl text-zinc-400 text-lg leading-relaxed">{study.subtitle}</p>
           <div className="flex flex-wrap gap-2 mt-6">
-            {["Laravel 12", "PHP 8", "MySQL", "Blade", "Eloquent"].map((tag) => (
+            {study.tags.map((tag) => (
               <span
                 key={tag}
                 className="px-3 py-1 text-[10px] font-mono rounded-md border border-zinc-800 bg-zinc-900/50 text-zinc-400 uppercase tracking-wider"
@@ -253,17 +253,11 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           </div>
           <div className="bg-zinc-900/60 p-6 flex items-start gap-3">
             <FileCode2 size={16} className="text-indigo-400 mt-0.5 shrink-0" />
-            <p className="text-sm text-zinc-400 leading-relaxed">
-              Fully re-engineered stateless-first: sessions, cache & queues moved out of the
-              filesystem onto the shared MySQL store.
-            </p>
+            <p className="text-sm text-zinc-400 leading-relaxed">{study.highlights[0]}</p>
           </div>
           <div className="bg-zinc-900/60 p-6 flex items-start gap-3">
             <TerminalSquare size={16} className="text-indigo-400 mt-0.5 shrink-0" />
-            <p className="text-sm text-zinc-400 leading-relaxed">
-              Hybrid Vercel build graph — PHP lambda for dynamics, CDN edge for assets — configured
-              manually in vercel.json.
-            </p>
+            <p className="text-sm text-zinc-400 leading-relaxed">{study.highlights[1]}</p>
           </div>
         </div>
 
@@ -278,7 +272,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
             className="text-white bg-linear-30 from-indigo-700 to-indigo-400 border-0"
             asChild
           >
-            <Link href="/projects/first-onw-hr">View Summary Case Study</Link>
+            <Link href={`/projects/${study.slug}`}>View Summary Case Study</Link>
           </Button>
           <Button className="bg-white/0 text-white hover:bg-white/[0.03] border-indigo-300/40 border" asChild>
             <Link href="/projects">Back to all systems</Link>
@@ -300,7 +294,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
             <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500" />
           </span>
           <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-zinc-400">
-            STATUS: PRODUCTION
+            STATUS: {study.status.toUpperCase()}
           </span>
         </div>
         <div className="hidden sm:flex items-center gap-3">
