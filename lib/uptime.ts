@@ -28,7 +28,7 @@ export const UPTIME_TARGETS: UptimeTarget[] = [
   { id: "portfolio", name: "Portfolio", url: "https://abdulrahman-sameh-dev.vercel.app" },
   { id: "dark-hub", name: "Dark Hub", url: "https://darkhub.dev" },
   { id: "sonbol", name: "Sonbol", url: "https://sonbol-self.vercel.app" },
-  { id: "zitsy-store", name: "Zitsy Store", url: "https://zitsy.darkhub.dev" },
+  { id: "zitsy-store", name: "Zitsy Store", url: "https://zitsy.vercel.app" },
   { id: "mailflare", name: "Mailflare Email", url: "https://mailflare.darkhub-dev.workers.dev" },
 ];
 

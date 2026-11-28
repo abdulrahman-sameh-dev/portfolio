@@ -448,7 +448,7 @@ export const siteConfig = {
       size: "large",
       datePublished: "2026-11-23",
       url: {
-        liveDemo: "https://zitsy.darkhub.dev/",
+        liveDemo: "https://zitsy.vercel.app/",
         github: "https://github.com/abdulrahman-sameh-dev/zitsy",
       },
       overview:
