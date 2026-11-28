@@ -404,6 +404,41 @@ export const siteConfig = {
   ] as Service[],
   projects: [
     {
+      slug: "sonbol",
+      title: "Sonbol (سُنبُل)",
+      status: "Live MVP",
+      description:
+        "A farmer-facing soil-analysis service prototype: token-based request tracking and a six-gate quality pipeline enforced in code.",
+      tags: ["Next.js", "TypeScript", "PostgreSQL", "PGlite", "Neon"],
+      size: "large",
+      datePublished: "2026-11-28",
+      url: {
+        liveDemo: "https://sonbol-self.vercel.app",
+        github: "https://github.com/abdulrahman-sameh-dev/SONBOL",
+        caseStudy: "/case-studies/sonbol",
+      },
+      overview:
+        "Sonbol is a service concept my team developed and pitched for the DEPI entrepreneurship course: soil analysis through external accredited labs, support from agricultural engineers, engineer-approved recommendations, and season-long follow-up for smallholder farmers in West Minya. As Product & Technology Lead I scoped the product and built the working prototype in about 48 hours: a public bilingual request flow with token-based tracking, and a role-based back office that moves each case through a six-gate quality pipeline.",
+      problem:
+        "Smallholder farmers in West Minya (typically 5-10 feddan) make fertilizer and treatment decisions with little data, and their default source of advice is input sellers with a conflict of interest. Lab soil analysis exists but is hard to access and harder to trust.",
+      architecture: {
+        summary:
+          "A single Next.js 16 + TypeScript app serves both audiences: a no-login farmer flow (request form, tracking code, status link, shareable PDF receipt, fictional demo case) and a role-based back office (admin, ops, field, engineer). Raw SQL migrations run on embedded PGlite locally and Neon serverless Postgres in production. Six quality gates are pure, fully tested functions; gate G3 makes independent engineer approval a database-backed invariant.",
+        stack: ["Next.js", "React 19", "TypeScript", "PostgreSQL", "PGlite", "Neon", "Vercel"],
+      },
+      challenges: [
+        "Cutting scope from a full business plan to a four-service MVP under a 48-hour deadline",
+        "Designing a farmer experience with no accounts, no app install, and paper-friendly receipts",
+        "Enforcing independent engineer approval as a hard gate, not a team policy",
+        "Keeping the pitch honest: 15 interviews recorded as interest, with all financials labeled as planning estimates",
+      ],
+      metrics: [
+        { value: "G1-G6", label: "Gate pipeline with enforced engineer approval" },
+        { value: "18", label: "Automated tests across gates, flow, requests, admin" },
+        { value: "48h", label: "From scope decision to deployed bilingual demo" },
+      ],
+    },
+    {
       slug: "zitsy-store",
       title: "Zitsy Store",
       status: "Live",

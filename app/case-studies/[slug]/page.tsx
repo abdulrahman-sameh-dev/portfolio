@@ -15,10 +15,11 @@ import {
   type CaseStudyBlock,
   type CaseStudySection,
 } from "@/lib/data/case-study-first-onw-hr";
+import { sonbolCaseStudy } from "@/lib/data/case-study-sonbol";
 
 export const dynamicParams = false;
 
-const caseStudies = [firstOnwHrCaseStudy];
+const caseStudies = [sonbolCaseStudy, firstOnwHrCaseStudy];
 
 export function generateStaticParams() {
   return caseStudies.map((study) => ({ slug: study.slug }));
