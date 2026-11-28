@@ -158,7 +158,7 @@ export default function Projects() {
         </div>
       </div>
 
-      <SystemStatusStrip stackLabel="NEXT.JS 16" systemsCount={systems.length} />
+      <SystemStatusStrip stackLabel="NEXT.JS 16" />
     </section>
   );
 }

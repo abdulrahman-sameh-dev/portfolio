@@ -131,6 +131,7 @@ export const NavMenu = ({ isOpen, onClose, handleContactClick }: NavMenuProps) =
                 { label: "Who I Am", href: "/about" },
                 { label: "Projects", href: "/projects" },
                 { label: "The Lab", href: "/lab" },
+                { label: "Status", href: "/status" },
                 { label: "Résumé", href: siteConfig.resumeUrl },
                 { label: "Get in touch", href: "/#contact" },
               ].map((item) => (
