@@ -221,7 +221,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           <div className="flex items-center gap-3 mb-5">
             <Layers size={16} className="text-indigo-400" />
             <span className="text-[10px] font-mono uppercase tracking-[0.3em] text-indigo-400">
-              Deprecated Markdown Converted to Docs
+              Long-form archive
             </span>
           </div>
           <div className="flex flex-wrap items-center gap-4 mb-6">
