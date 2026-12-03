@@ -96,7 +96,9 @@ export default function ResumePage() {
               TypeScript, Laravel, PHP, MySQL, and Node.js. I focus on understanding the problem,
               planning the work in clear milestones, and building applications that hold up in real
               use. My recent work includes a Printify-connected storefront, a local-first video
-              clipping tool, and a Laravel platform adapted for serverless deployment.
+              clipping tool, a Laravel platform adapted for serverless deployment, and a
+              farmer-facing service venture I led from field interviews and a costed business model
+              to a pitched, working prototype.
             </p>
           </section>
 

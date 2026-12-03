@@ -209,6 +209,32 @@ export const careerNodes: CareerNode[] = [
     connectedTo: [],
   },
   {
+    id: "sonbol",
+    title: "Sonbol — Service Venture",
+    category: "project",
+    epoch: "architect",
+    timeline: "2026.11 — 2026.12",
+    summary:
+      "A soil-analysis service venture for smallholder farmers, taken from field interviews and a costed business model to a pitched prototype and a 12-week pilot plan. I led product and technology in a four-person team: scope, the six-gate quality model, the prototype, the pitch deck and the explainer video.",
+    impactMetrics: [
+      "15 customer interviews across 275 feddan in the target area",
+      "12-week pilot plan with GO / REVISE / STOP decision gates and a scored risk register",
+      "EGP 250K pilot ask tied to four budget lines, not a round number",
+    ],
+    architectureDecisions: [
+      "Cut the service to four validated lines before writing code; no lab, no factory, no farmer accounts",
+      "Make independent engineer approval a database invariant rather than a team policy",
+    ],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "PGlite", "Neon"],
+    actionLinks: {
+      caseStudyUrl: "/case-studies/sonbol",
+      liveDemoUrl: "https://sonbol-self.vercel.app",
+    },
+    x: 700,
+    y: 600,
+    connectedTo: ["architecture-mindset"],
+  },
+  {
     id: "first-onw-hr",
     title: "First Onw HR Platform",
     category: "project",
