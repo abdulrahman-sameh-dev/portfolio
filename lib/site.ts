@@ -408,8 +408,8 @@ export const siteConfig = {
       title: "Sonbol (سُنبُل)",
       status: "Live MVP",
       description:
-        "A farmer-facing soil-analysis service prototype: token-based request tracking and a six-gate quality pipeline enforced in code.",
-      tags: ["Next.js", "TypeScript", "PostgreSQL", "PGlite", "Neon"],
+        "A soil-analysis service venture for smallholder farmers: field validation, a costed pilot model, a 12-week project plan, and a working prototype that enforces independent engineer approval.",
+      tags: ["New Venture", "Project Management", "Next.js", "PostgreSQL"],
       size: "large",
       datePublished: "2026-11-28",
       url: {
@@ -418,7 +418,7 @@ export const siteConfig = {
         caseStudy: "/case-studies/sonbol",
       },
       overview:
-        "Sonbol is a service concept my team developed and pitched for the DEPI entrepreneurship course: soil analysis through external accredited labs, support from agricultural engineers, engineer-approved recommendations, and season-long follow-up for smallholder farmers in West Minya. As Product & Technology Lead I scoped the product and built the working prototype in about 48 hours: a public bilingual request flow with token-based tracking, and a role-based back office that moves each case through a six-gate quality pipeline.",
+        "Sonbol is a service venture my four-person team developed and pitched in the DEPI entrepreneurship track: soil analysis through external accredited labs, agricultural engineers, engineer-approved recommendations, resold inputs and season-long follow-up for smallholder farmers in West Minya. As Product & Technology Lead I ran the venture work and the build: 15 customer interviews across 275 feddan, the package and break-even model behind a 250K EGP pilot ask, a 12-week project plan with decision gates and a risk register, a 16-slide pitch deck, a 3-minute explainer video, and the working Next.js prototype with a six-gate quality pipeline.",
       problem:
         "Smallholder farmers in West Minya (typically 5-10 feddan) make fertilizer and treatment decisions with little data, and their default source of advice is input sellers with a conflict of interest. Lab soil analysis exists but is hard to access and harder to trust.",
       architecture: {
@@ -427,15 +427,16 @@ export const siteConfig = {
         stack: ["Next.js", "React 19", "TypeScript", "PostgreSQL", "PGlite", "Neon", "Vercel"],
       },
       challenges: [
-        "Cutting scope from a full business plan to a four-service MVP under a 48-hour deadline",
-        "Designing a farmer experience with no accounts, no app install, and paper-friendly receipts",
-        "Enforcing independent engineer approval as a hard gate, not a team policy",
-        "Keeping the pitch honest: 15 interviews recorded as interest, with all financials labeled as planning estimates",
+        "Rebuilding the project plan around seven gaps a trainer named in a 7/10 review of the business plan",
+        "Sizing a market with no research budget, where the obvious national figure describes a different district",
+        "Spotting the cash trap in a profitable package: the farm pays 92,700 while the supplier is paid 66,000 first",
+        "Cutting the product to four validated services so a working demo existed on pitch day",
+        "Keeping the pitch honest: 15 interviews recorded as interest, with every price and margin labeled as an assumption",
       ],
       metrics: [
-        { value: "G1-G6", label: "Gate pipeline with enforced engineer approval" },
-        { value: "18", label: "Automated tests across gates, flow, requests, admin" },
-        { value: "48h", label: "From scope decision to deployed bilingual demo" },
+        { value: "15 / 275", label: "Customer interviews and feddan covered in field validation" },
+        { value: "2 / month", label: "Farms needed to break even on the team's package price" },
+        { value: "250K EGP", label: "Four-month pilot ask, tied to four budget lines" },
       ],
     },
     {
