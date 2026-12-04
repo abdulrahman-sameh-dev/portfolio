@@ -167,6 +167,7 @@ function BlockImages({
             sizes="(max-width: 640px) 100vw, 50vw"
             className="w-full h-auto border-b border-zinc-800/60"
             priority={i === 0}
+            unoptimized={item.src.startsWith("/assets/sonbol/")}
           />
           <figcaption className="px-4 py-3 font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400 leading-relaxed">
             {item.caption}

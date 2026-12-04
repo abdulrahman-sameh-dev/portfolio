@@ -84,7 +84,7 @@ export default function SonbolPitchPage() {
       {/* top bar */}
       <div className="flex items-center justify-between px-5 md:px-6 py-3 border-b border-[#1F5138]/15">
         <div className="flex items-center gap-3">
-          <Image src="/assets/sonbol/logo.png" alt="Sonbol" width={22} height={22} className="rounded" />
+          <Image unoptimized src="/assets/sonbol/logo.png" alt="Sonbol" width={22} height={22} className="rounded" />
           <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#1F5138]">
             Sonbol · Pitch deck
           </span>
@@ -97,7 +97,7 @@ export default function SonbolPitchPage() {
       {/* hero */}
       <div className="px-6 md:px-10 lg:px-12 pt-10 pb-8 border-b border-[#1F5138]/10">
         <div className="flex items-center gap-4">
-          <Image src="/assets/sonbol/logo.png" alt="Sonbol logo" width={56} height={56} className="rounded-lg" />
+          <Image unoptimized src="/assets/sonbol/logo.png" alt="Sonbol logo" width={56} height={56} className="rounded-lg" />
           <div>
             <p className={`${anton.className} text-2xl text-[#16301F]`}>SONBOL · سُنبُل</p>
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#1F5138]/70">
