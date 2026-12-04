@@ -22,6 +22,7 @@ export const sonbolCaseStudy: {
   status: string;
   tags: string[];
   highlights: [string, string];
+  topCta?: { title: string; text: string; href: string; label: string; meta?: string };
   sections: CaseStudySection[];
 } = {
   slug: "sonbol",
@@ -36,6 +37,13 @@ export const sonbolCaseStudy: {
     "A soil-analysis service for smallholder farmers, taken from a business plan to a working prototype, a 16-slide pitch, a 3-minute explainer video and a 12-week pilot plan, in a four-person team.",
   summary:
     "A service venture for farmers in West Minya: customer interviews and market sizing, a costed package and break-even model, a four-month pilot design, and a Next.js prototype that enforces independent engineer approval.",
+  topCta: {
+    title: "Read the pitch as a page",
+    text: "The 16-slide deck that went to the programme, rebuilt in Sonbol's own colours: the customer, the service, the prototype, the six gates, the business model, the pilot economics and the four-month plan.",
+    href: "/case-studies/sonbol/pitch",
+    label: "Open the pitch",
+    meta: "16 slides · explainer video · PDF download",
+  },
   sections: [
     {
       id: "executive-summary",

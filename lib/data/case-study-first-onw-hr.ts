@@ -4,7 +4,8 @@ export type CaseStudyBlock =
   | { kind: "code"; title: string; lang: string; code: string }
   | { kind: "table"; headers: string[]; rows: string[][] }
   | { kind: "hurdle"; title: string; problem: string; solution: string }
-  | { kind: "images"; items: { src: string; alt: string; caption: string }[] };
+  | { kind: "images"; items: { src: string; alt: string; caption: string }[] }
+  | { kind: "cta"; title: string; text: string; href: string; label: string; meta?: string };
 
 export type CaseStudySection = {
   id: string;
@@ -73,6 +74,7 @@ export const firstOnwHrCaseStudy: {
   status: string;
   tags: string[];
   highlights: [string, string];
+  topCta?: { title: string; text: string; href: string; label: string; meta?: string };
   sections: CaseStudySection[];
 } = {
   slug: "first-onw-hr",

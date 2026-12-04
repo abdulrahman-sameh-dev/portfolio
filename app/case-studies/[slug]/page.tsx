@@ -126,6 +126,27 @@ function BlockList({ items }: { items: string[] }) {
   );
 }
 
+function BlockCta({ block }: { block: Extract<CaseStudyBlock, { kind: "cta" }> }) {
+  return (
+    <div className="rounded-3xl border border-emerald-500/25 bg-gradient-to-br from-emerald-950/40 to-zinc-900/40 p-6 md:p-8">
+      <div className="flex flex-wrap items-center justify-between gap-6">
+        <div className="max-w-2xl">
+          <h3 className="text-lg md:text-xl font-bold text-white tracking-tight">{block.title}</h3>
+          <p className="mt-2 text-sm text-zinc-400 leading-relaxed">{block.text}</p>
+          {block.meta && (
+            <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.15em] text-emerald-300/70">
+              {block.meta}
+            </p>
+          )}
+        </div>
+        <Button className="bg-linear-30 from-emerald-700 to-emerald-400 border-0 text-white" asChild>
+          <Link href={block.href}>{block.label}</Link>
+        </Button>
+      </div>
+    </div>
+  );
+}
+
 function BlockImages({
   items,
 }: {
@@ -195,6 +216,8 @@ function SectionBlock({ block }: { block: CaseStudyBlock }) {
       return <BlockHurdle block={block} />;
     case "images":
       return <BlockImages items={block.items} />;
+    case "cta":
+      return <BlockCta block={block} />;
   }
 }
 
@@ -294,6 +317,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           </div>
         </div>
 
+        {study.topCta && (
+          <div className="mb-10">
+            <BlockCta block={{ kind: "cta", ...study.topCta }} />
+          </div>
+        )}
+
         {/* Sections */}
         {study.sections.map((section) => (
           <Section key={section.id} section={section} />
@@ -309,7 +338,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           </Button>
           {study.slug === "sonbol" && (
             <Button className="bg-white/0 text-white hover:bg-white/[0.03] border-indigo-300/40 border" asChild>
-              <Link href="/case-studies/sonbol/deck">Read the deck as a page</Link>
+              <Link href="/case-studies/sonbol/pitch">Read the pitch as a page</Link>
             </Button>
           )}
           <Button className="bg-white/0 text-white hover:bg-white/[0.03] border-indigo-300/40 border" asChild>
