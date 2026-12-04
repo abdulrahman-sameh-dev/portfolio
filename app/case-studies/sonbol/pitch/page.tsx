@@ -115,6 +115,12 @@ export default function SonbolPitchPage() {
           order, same numbers, without the slides that carry teammates&apos; names.
         </p>
 
+        <p className="mt-4 max-w-2xl text-sm md:text-base text-[#3B4A3F] leading-relaxed">
+          I was the Technical Lead on the four-person team, and a member of it in the plan and the
+          pitch. The deck, this page and the explainer video are my work; the market research, the
+          interviews and the business-model and financial research were the team&apos;s.
+        </p>
+
         <div className="mt-6 flex flex-wrap gap-3">
           <a
             href="/assets/sonbol/sonbol-pitch.pdf"

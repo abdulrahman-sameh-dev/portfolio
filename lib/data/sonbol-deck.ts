@@ -175,7 +175,7 @@ export const deckSlides: DeckSlide[] = [
       { label: "Problem and research", text: "Problem study and goals, data collection through surveys, official data and published research." },
       { label: "Finance", text: "The financial plan and the pilot budget." },
       { label: "Marketing", text: "The marketing plan and customer acquisition." },
-      { label: "Product and technology", text: "Scope, the quality model and the working prototype." },
+      { label: "Technology and delivery", text: "Scope, the quality model and the working prototype." },
     ],
     note: "The published version of this slide lists roles only, with teammates' names and employers removed.",
   },

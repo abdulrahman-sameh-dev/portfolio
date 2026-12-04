@@ -30,13 +30,13 @@ export const sonbolCaseStudy: {
   status: "Live MVP",
   tags: ["New Venture", "Project Management", "Next.js", "PostgreSQL", "Pitch + Video"],
   highlights: [
-    "Venture work end to end: 15 field interviews, a costed service model, a 250K EGP pilot ask, and a 12-week project plan rebuilt after a trainer's review.",
+    "Technical lead on a four-person venture: the service scope, a six-gate quality model, a working prototype, the pitch deck and explainer video, and a 12-week pilot plan rebuilt after a trainer's review.",
     "The product half is real code: a no-login farmer flow and a six-gate pipeline where an independent engineer's approval is a database invariant.",
   ],
   subtitle:
     "A soil-analysis service for smallholder farmers, taken from a business plan to a working prototype, a 16-slide pitch, a 3-minute explainer video and a 12-week pilot plan, in a four-person team.",
   summary:
-    "A service venture for farmers in West Minya: customer interviews and market sizing, a costed package and break-even model, a four-month pilot design, and a Next.js prototype that enforces independent engineer approval.",
+    "A four-person service venture for farmers in West Minya: the team's field research and costed pilot model, plus the Next.js prototype I built, which enforces independent engineer approval.",
   topCta: {
     title: "Read the pitch as a page",
     text: "The 16-slide deck that went to the programme, rebuilt in Sonbol's own colours: the customer, the service, the prototype, the six gates, the business model, the pilot economics and the four-month plan.",
@@ -56,13 +56,13 @@ export const sonbolCaseStudy: {
         },
         {
           kind: "paragraph",
-          text: "I was Product & Technology Lead. I defined the service scope and the quality model, designed and built the working prototype, produced the pitch deck and the explainer video, and worked with the team on the revised project management plan. This page covers the whole arc, not just the code, because the venture work is the part that is hardest to prove anywhere else.",
+          text: "I was the Technical Lead in a four-person entrepreneurship team, and a member of that team in the plan and the pitch. I owned the service scope and the quality model, designed and built the working prototype, produced the pitch deck and the explainer video, and helped rebuild the project management plan after a professional review. The market research, the customer interviews and the business-model and financial research were the team’s work, not mine, and this page credits them as such. It covers the whole arc, not just the code, because the venture work is the part that is hardest to prove anywhere else.",
         },
         {
           kind: "table",
           headers: ["Project at a glance", "Value"],
           rows: [
-            ["My role", "Product & Technology Lead (team of 4)"],
+            ["My role", "Technical Lead, four-person team (scope, quality model, prototype, deck, video)"],
             ["Context", "DEPI entrepreneurship track; team pitch on 28 Nov 2026"],
             ["Deliverables", "Pitch deck v23 (16 slides), 3-minute explainer video, working prototype, project management plan v2.0"],
             ["Customer", "Smallholder and graduate farmers in West Minya, typically 5 to 10 feddan"],
@@ -75,11 +75,11 @@ export const sonbolCaseStudy: {
         },
         {
           kind: "paragraph",
-          text: "Three kinds of work are visible here, and they were done in this order: entrepreneurship (problem, customer, market, business model, ask), project management (scope, work breakdown, schedule, decision gates, risks, and a plan rebuilt after a professional review), and product engineering (a prototype that runs today).",
+          text: "Three kinds of work are visible here: the team’s entrepreneurship work (problem, customer, market, business model, ask, which I took part in as a team member), the project management work (scope, work breakdown, schedule, decision gates, risks, and a plan rebuilt after a professional review), and the product engineering I did myself (a prototype that runs today).",
         },
         {
           kind: "paragraph",
-          text: "Honesty note, because a portfolio should not oversell: Sonbol is a validated concept with a working prototype, not a launched business. The field work is 15 interviews showing interest, not paid demand. Every price, margin and break-even figure below is a planning assumption the team chose, not observed revenue. What is real is the work: the research, the model, the plan, the deck, the video, and the software.",
+          text: "Honesty note, because a portfolio should not oversell: Sonbol is a validated concept with a working prototype, not a launched business. The field work is 15 interviews showing interest, not paid demand. Every price, margin and break-even figure below is a planning assumption the team chose, not observed revenue. What is real is the work: the team’s research and model, and the plan, deck, video and software I built.",
         },
       ],
     },
@@ -169,7 +169,7 @@ export const sonbolCaseStudy: {
       blocks: [
         {
           kind: "paragraph",
-          text: "Field work was done in the target area before the pitch: 15 farmers and producers across West Minya and the Qattara area, covering 275 feddan in total, with typical holdings of 5 to 10 feddan and a few plots of up to 200 feddan shared among about ten people. Each conversation covered how they choose fertilizer today, what a lab test would be worth to them, and whether they would pay for a managed service. The prototype was shown in those conversations, so the questions were about a service they could see, not a description.",
+          text: "The team’s field work was done in the target area before the pitch: 15 farmers and producers across West Minya and the Qattara area, covering 275 feddan in total, with typical holdings of 5 to 10 feddan and a few plots of up to 200 feddan shared among about ten people. Each conversation covered how they choose fertilizer today, what a lab test would be worth to them, and whether they would pay for a managed service. The prototype was shown in those conversations, so the questions were about a service they could see, not a description.",
         },
         {
           kind: "list",
