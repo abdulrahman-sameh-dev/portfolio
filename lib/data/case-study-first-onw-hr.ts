@@ -3,7 +3,8 @@ export type CaseStudyBlock =
   | { kind: "list"; items: string[] }
   | { kind: "code"; title: string; lang: string; code: string }
   | { kind: "table"; headers: string[]; rows: string[][] }
-  | { kind: "hurdle"; title: string; problem: string; solution: string };
+  | { kind: "hurdle"; title: string; problem: string; solution: string }
+  | { kind: "images"; items: { src: string; alt: string; caption: string }[] };
 
 export type CaseStudySection = {
   id: string;

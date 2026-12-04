@@ -326,8 +326,66 @@ export const sonbolCaseStudy: {
       ],
     },
     {
+      id: "artifacts",
+      label: "09 // Artifacts",
+      title: "The Deck, Slide by Slide",
+      intro:
+        "Selected slides from the 16-slide pitch deck that went to the programme. Four slides are left out on purpose: the cover and the team slide carry teammates' names, the market slide carries a figure the team could not independently verify, and the financial slides carry supplier costs that are still commercial assumptions.",
+      blocks: [
+        {
+          kind: "images",
+          items: [
+            {
+              src: "/assets/sonbol/sonbol-deck-02.webp",
+              alt: "Slide 2: the customer story, a young graduate with 5 feddan who wants to farm with science",
+              caption: "Slide 02 · The customer story, marked on the slide as fictional",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-03.webp",
+              alt: "Slide 3: one service covering soil test, engineer recommendation, organic supply and follow-up",
+              caption: "Slide 03 · One service, four steps, no lab or factory of our own",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-04.webp",
+              alt: "Slide 4: prototype screens for the farmer request form and status link",
+              caption: "Slide 04 · Prototype, farmer side: request, tracking code, status link",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-05.webp",
+              alt: "Slide 5: back-office dashboard and engineer approval screen",
+              caption: "Slide 05 · Prototype, team side: the back office and the engineer approval screen",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-06.webp",
+              alt: "Slide 6: the six gates G1 to G6 enforced by the software",
+              caption: "Slide 06 · The six gates, enforced by the software rather than by memory",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-09.webp",
+              alt: "Slide 9: the business model canvas",
+              caption: "Slide 09 · The team's business model canvas",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-10.webp",
+              alt: "Slide 10: validation, 15 interviews and a working prototype",
+              caption: "Slide 10 · Validation: 15 interviews, 275 feddan, labelled as interest not paid demand",
+            },
+            {
+              src: "/assets/sonbol/sonbol-deck-15.webp",
+              alt: "Slide 15: key milestones for the first four months",
+              caption: "Slide 15 · The first four months, as milestones",
+            },
+          ],
+        },
+        {
+          kind: "paragraph",
+          text: "The deck and the video were submitted together with a read-me that set the reading order (PDF first, then the video, then the PowerPoint with its font note). The prototype screens on slides 4 to 6 are real screenshots filled with test data, not mockups.",
+        },
+      ],
+    },
+    {
       id: "outcome",
-      label: "09 // Outcome & Limits",
+      label: "10 // Outcome & Limits",
       title: "What Shipped, and What Did Not",
       blocks: [
         {
@@ -356,7 +414,7 @@ export const sonbolCaseStudy: {
     },
     {
       id: "lessons",
-      label: "10 // What I Learned",
+      label: "11 // What I Learned",
       title: "Five Things I Would Carry Into the Next Venture",
       blocks: [
         {

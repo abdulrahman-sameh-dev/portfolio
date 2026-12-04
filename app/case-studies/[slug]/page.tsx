@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowLeft,
   Database,
@@ -125,6 +126,36 @@ function BlockList({ items }: { items: string[] }) {
   );
 }
 
+function BlockImages({
+  items,
+}: {
+  items: { src: string; alt: string; caption: string }[];
+}) {
+  return (
+    <div className="grid sm:grid-cols-2 gap-4">
+      {items.map((item, i) => (
+        <figure
+          key={item.src}
+          className="rounded-2xl overflow-hidden border border-zinc-800/60 bg-zinc-900/40"
+        >
+          <Image
+            src={item.src}
+            alt={item.alt}
+            width={1280}
+            height={720}
+            sizes="(max-width: 640px) 100vw, 50vw"
+            className="w-full h-auto border-b border-zinc-800/60"
+            priority={i === 0}
+          />
+          <figcaption className="px-4 py-3 font-mono text-[10px] uppercase tracking-[0.12em] text-zinc-400 leading-relaxed">
+            {item.caption}
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
+
 function BlockHurdle({ block }: { block: Extract<CaseStudyBlock, { kind: "hurdle" }> }) {
   return (
     <div className="grid lg:grid-cols-2 gap-px bg-zinc-800/50 rounded-2xl overflow-hidden border border-zinc-800/50">
@@ -162,6 +193,8 @@ function SectionBlock({ block }: { block: CaseStudyBlock }) {
       return <BlockTable headers={block.headers} rows={block.rows} />;
     case "hurdle":
       return <BlockHurdle block={block} />;
+    case "images":
+      return <BlockImages items={block.items} />;
   }
 }
 
@@ -274,6 +307,11 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           >
             <Link href={`/projects/${study.slug}`}>View Summary Case Study</Link>
           </Button>
+          {study.slug === "sonbol" && (
+            <Button className="bg-white/0 text-white hover:bg-white/[0.03] border-indigo-300/40 border" asChild>
+              <Link href="/case-studies/sonbol/deck">Read the deck as a page</Link>
+            </Button>
+          )}
           <Button className="bg-white/0 text-white hover:bg-white/[0.03] border-indigo-300/40 border" asChild>
             <Link href="/projects">Back to all systems</Link>
           </Button>
