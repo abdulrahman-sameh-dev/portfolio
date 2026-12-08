@@ -27,16 +27,16 @@ export const sonbolCaseStudy: {
 } = {
   slug: "sonbol",
   title: "Sonbol (سُنبُل)",
-  status: "Live MVP",
+  status: "Delivered · MVP live",
   tags: ["New Venture", "Project Management", "Next.js", "PostgreSQL", "Pitch + Video"],
   highlights: [
-    "Technical lead on a four-person venture: the service scope, a six-gate quality model, a working prototype, the pitch deck and explainer video, and a 12-week pilot plan rebuilt after a trainer's review.",
+    "Technical lead on a four-person venture: the service scope, a six-gate quality model, a working prototype, the pitch deck and explainer video, and a 12-week pilot plan rebuilt after a trainer's review, presented to the programme's final panel on 7 December 2026 and delivered as six standalone planning artifacts.",
     "The product half is real code: a no-login farmer flow and a six-gate pipeline where an independent engineer's approval is a database invariant.",
   ],
   subtitle:
-    "A soil-analysis service for smallholder farmers, taken from a business plan to a working prototype, a 16-slide pitch, a 3-minute explainer video and a 12-week pilot plan, in a four-person team.",
+    "A soil-analysis service for smallholder farmers, taken from a business plan to a working prototype, a 16-slide pitch, a 3-minute explainer video and a 12-week pilot plan, presented to the programme's final panel on 7 December 2026, in a four-person team.",
   summary:
-    "A four-person service venture for farmers in West Minya: the team's field research and costed pilot model, plus the Next.js prototype I built, which enforces independent engineer approval.",
+    "A four-person service venture for farmers in West Minya: the team's field research and costed pilot model, the Next.js prototype I built that enforces independent engineer approval, and the project management pack delivered as six standalone documents.",
   topCta: {
     title: "Read the pitch as a page",
     text: "The 16-slide deck that went to the programme, rebuilt in Sonbol's own colours: the customer, the service, the prototype, the six gates, the business model, the pilot economics and the four-month plan.",
@@ -52,7 +52,7 @@ export const sonbolCaseStudy: {
       blocks: [
         {
           kind: "paragraph",
-          text: "Sonbol (سُنبُل, \"ear of wheat\") is a service venture my four-person team developed in the Digital Egypt Pioneers Initiative (DEPI) entrepreneurship track and pitched on 28 November 2026. It sells one complete decision to a farmer: a soil sample is taken, an accredited external lab analyses it, an agricultural engineer interprets the results, a second engineer approves the recommendation, the inputs are supplied, and the farm is followed up through the season. We own no lab and no factory. That scope decision is what made the service launchable by a student team.",
+          text: "Sonbol (سُنبُل, \"ear of wheat\") is a service venture my four-person team developed in the Digital Egypt Pioneers Initiative (DEPI). It started in the programme's entrepreneurship course, where the team pitched it on 28 November 2026, and it became my final project on the project management track, presented to the final panel on 7 December 2026. It sells one complete decision to a farmer: a soil sample is taken, an accredited external lab analyses it, an agricultural engineer interprets the results, a second engineer approves the recommendation, the inputs are supplied, and the farm is followed up through the season. We own no lab and no factory. That scope decision is what made the service launchable by a student team.",
         },
         {
           kind: "paragraph",
@@ -63,14 +63,14 @@ export const sonbolCaseStudy: {
           headers: ["Project at a glance", "Value"],
           rows: [
             ["My role", "Technical Lead, four-person team (scope, quality model, prototype, deck, video)"],
-            ["Context", "DEPI entrepreneurship track; team pitch on 28 Nov 2026"],
-            ["Deliverables", "Pitch deck v23 (16 slides), 3-minute explainer video, working prototype, project management plan v2.0"],
+            ["Context", "DEPI: entrepreneurship-course venture and project management final project; pitch 28 Nov 2026; final panel 7 Dec 2026"],
+            ["Deliverables", "Pitch deck (16 slides), 3-minute explainer video, working prototype, project management plan v2.0, and six standalone planning artifacts"],
             ["Customer", "Smallholder and graduate farmers in West Minya, typically 5 to 10 feddan"],
             ["Pilot design", "8 to 10 farms over 4 months"],
             ["Unit economics", "EGP 92,700 package per 5-feddan farm, EGP 25,300 profit, break-even at about 2 farms per month"],
             ["Ask", "EGP 250,000 for the four-month pilot"],
             ["Prototype", "Next.js 16 + PostgreSQL, no-login farmer flow, role-based back office, six quality gates"],
-            ["Status", "Pitched and submitted; prototype live; pre-revenue, no paying customers"],
+            ["Status", "Delivered: final panel presented 7 Dec 2026; prototype live; pilot not started; pre-revenue, no paying customers"],
           ],
         },
         {
@@ -215,6 +215,18 @@ export const sonbolCaseStudy: {
           text: "The plan itself is shaped as a 12-week pilot, not a permanent operation: a project charter, hybrid governance, and three decision gates where the team either continues or stops. Week 4 checks readiness, week 8 checks performance, week 12 decides viability, and each gate ends in GO, REVISE or STOP. Quality is not a separate section: the six product gates (G1 to G6) are the delivery checkpoints, so the plan and the software measure the same thing.",
         },
         {
+          kind: "paragraph",
+          text: "What the repository holds now is the plan as a set of working documents rather than one file. Six artifacts that had been tables inside the plan stand on their own in 02_Planning: a stakeholder analysis with a power and interest grid and a communication matrix, a three-level work breakdown structure, a WBS dictionary with cost, resources and assumptions for every package, a schedule with a Phase B baseline, a budget tied to the WBS, and a risk management plan. Taking them out of the document exposed three contradictions the single file had hidden: a Gantt chart labelled as a 12-week pilot but dated to the finished Phase A, three activity durations that disagreed between the WBS dictionary and the critical path, and a compliance map that marked the stakeholder analysis as closed when it was a six-row table inside another document. The pack corrects all three, and the compliance map carries the correction note and its date.",
+        },
+        {
+          kind: "cta",
+          title: "The planning pack, artifact by artifact",
+          text: "The six standalone documents and the corrected Phase B Gantt sit in 02_Planning on the repository, next to the project plan and the risk register they came from.",
+          href: "https://github.com/abdulrahman-sameh-dev/SONBOL/tree/main/02_Planning",
+          label: "Open 02_Planning",
+          meta: "6 standalone artifacts · Phase B Gantt",
+        },
+        {
           kind: "hurdle",
           title: "Turning feedback into a plan, not an apology",
           problem:
@@ -249,6 +261,7 @@ export const sonbolCaseStudy: {
             ["Explainer video", "About 3 minutes, English voiceover, Arabic captions, real prototype screen recordings, light Sonbol identity", "Programme submission and the panel"],
             ["Working prototype", "Next.js and PostgreSQL app, live on Vercel, with a fictional demo case", "Judges, farmers in interviews, the team"],
             ["Project management plan v2.0", "12-week pilot plan: charter, WBS, schedule, gates, risk register, RACI", "The trainer's review and the final discussion"],
+            ["Final panel deck", "16 slides presented on 7 December 2026, with the remaining slides held as backup; the same numbers as the pack", "The DEPI final panel"],
           ],
         },
         {
@@ -262,6 +275,10 @@ export const sonbolCaseStudy: {
         {
           kind: "paragraph",
           text: "The handover was deliberately boring: one folder, a read-me image in Arabic and English that tells the reader to open the PDF first, then the video, then the PowerPoint (with a note on installing the Anton font), and file names that carry their version. The last version of the deck and the video are the ones that were submitted.",
+        },
+        {
+          kind: "paragraph",
+          text: "The last deadline was the final panel on 7 December 2026. The team presented a 16-slide cut of the deck and kept the remaining slides as backup for questions. My part was the gates, the prototype, the status slide and the ask, and I ran the live demo myself in case the site or the room's network failed.",
         },
       ],
     },
@@ -402,14 +419,19 @@ export const sonbolCaseStudy: {
           rows: [
             ["Working prototype, live, with a fictional demo case", "Any paying customer or signed pilot farm"],
             ["16-slide pitch deck and 3-minute explainer video, submitted in their final versions", "A finished pilot: the 8 to 10 farms are a plan, not a result"],
-            ["12-week project management plan with WBS, schedule, gates and risk register", "Independent verification of the market figures"],
+            ["A 12-week project management plan, plus six standalone artifacts: stakeholder analysis, WBS, WBS dictionary, schedule, budget and risk management plan", "Independent verification of the market figures"],
             ["15 field interviews across 275 feddan", "A tested price: the package is a hypothesis"],
-            ["A presented pitch on 28 November 2026, with the prototype behind a QR code", "A final narration recording for the video, which the team may re-record"],
+            ["A course pitch on 28 November 2026 and the final panel on 7 December 2026, both with the prototype behind a QR code", "A pilot start date and a budget split across the WBS, both still the team's decisions"],
+            ["The corrected planning pack on the repository (commit ee29845, 8 December 2026)", "A final narration recording for the video, which the team may re-record"],
           ],
         },
         {
           kind: "paragraph",
           text: "The honest read of the outcome: the team produced a coherent venture package that a panel could interrogate, and a piece of software that does what the pitch says it does. The next real step is not more slides, it is one paid farm. Everything in the model should be treated as wrong until a farmer transfers money and an engineer delivers a recommendation through the app.",
+        },
+        {
+          kind: "paragraph",
+          text: "The project is closed for now. The plan is complete and the prototype runs, but the pilot has not started, and two decisions stay with the team: when Phase B begins (the schedule assumes 4 January) and how the 250,000 splits across the work packages.",
         },
         {
           kind: "list",
