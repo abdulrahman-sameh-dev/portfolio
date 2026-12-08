@@ -419,10 +419,10 @@ export const sonbolCaseStudy: {
           rows: [
             ["Working prototype, live, with a fictional demo case", "Any paying customer or signed pilot farm"],
             ["16-slide pitch deck and 3-minute explainer video, submitted in their final versions", "A finished pilot: the 8 to 10 farms are a plan, not a result"],
-            ["A 12-week project management plan, plus six standalone artifacts: stakeholder analysis, WBS, WBS dictionary, schedule, budget and risk management plan", "Independent verification of the market figures"],
+            ["Project management plan plus six standalone artifacts", "Independent verification of the market figures"],
             ["15 field interviews across 275 feddan", "A tested price: the package is a hypothesis"],
-            ["A course pitch on 28 November 2026 and the final panel on 7 December 2026, both with the prototype behind a QR code", "A pilot start date and a budget split across the WBS, both still the team's decisions"],
-            ["The corrected planning pack on the repository (commit ee29845, 8 December 2026)", "A final narration recording for the video, which the team may re-record"],
+            ["Course pitch (28 Nov 2026) and final panel (7 Dec 2026)", "A pilot start date and a budget split across the WBS"],
+            ["Corrected planning pack on the repository (commit ee29845)", "A final narration recording for the video, which the team may re-record"],
           ],
         },
         {
