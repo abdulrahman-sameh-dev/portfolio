@@ -215,10 +215,11 @@ export const careerNodes: CareerNode[] = [
     epoch: "architect",
     timeline: "2026.11 — 2026.12",
     summary:
-      "A soil-analysis service venture for smallholder farmers, taken from field interviews and a costed business model to a pitched prototype and a 12-week pilot plan. I was the technical lead in a four-person team: the service scope, the six-gate quality model, the prototype, the pitch deck and the explainer video. The market and business-model research was the team’s.",
+      "A soil-analysis service venture for smallholder farmers, taken from field interviews and a costed business model to a working prototype and a 12-week pilot plan, presented to the DEPI final panel in December 2026 and delivered as six standalone planning artifacts. I was the technical lead in a four-person team: the service scope, the six-gate quality model, the prototype, the pitch deck and the explainer video. The market and business-model research was the team’s.",
     impactMetrics: [
       "15 customer interviews across 275 feddan in the target area",
       "12-week pilot plan with GO / REVISE / STOP decision gates and a scored risk register",
+      "Six standalone planning artifacts: stakeholder analysis, WBS, WBS dictionary, schedule, budget, risk plan",
       "EGP 250K pilot ask tied to four budget lines, not a round number",
     ],
     architectureDecisions: [
@@ -228,6 +229,7 @@ export const careerNodes: CareerNode[] = [
     stack: ["Next.js", "TypeScript", "PostgreSQL", "PGlite", "Neon"],
     actionLinks: {
       caseStudyUrl: "/case-studies/sonbol",
+      githubUrl: "https://github.com/abdulrahman-sameh-dev/SONBOL",
       liveDemoUrl: "https://sonbol-self.vercel.app",
     },
     x: 700,
