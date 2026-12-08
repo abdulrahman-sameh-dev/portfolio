@@ -406,9 +406,9 @@ export const siteConfig = {
     {
       slug: "sonbol",
       title: "Sonbol (سُنبُل)",
-      status: "Live MVP",
+      status: "Delivered · MVP live",
       description:
-        "A soil-analysis service venture for smallholder farmers: field validation, a costed pilot model, a 12-week project plan, and a working prototype that enforces independent engineer approval.",
+        "A soil-analysis service venture for smallholder farmers: field validation, a costed pilot model, a 12-week project plan delivered as six standalone artifacts, and a working prototype that enforces independent engineer approval.",
       tags: ["New Venture", "Project Management", "Next.js", "PostgreSQL"],
       size: "large",
       datePublished: "2026-11-28",
@@ -418,7 +418,7 @@ export const siteConfig = {
         caseStudy: "/case-studies/sonbol",
       },
       overview:
-        "Sonbol is a service venture my four-person team developed and pitched in the DEPI entrepreneurship track: soil analysis through external accredited labs, agricultural engineers, engineer-approved recommendations, resold inputs and season-long follow-up for smallholder farmers in West Minya. I was the Technical Lead in the team and a member of it in the plan and the pitch: I owned the service scope, the six-gate quality pipeline and the working Next.js prototype, produced the 16-slide pitch deck and the 3-minute explainer video, and helped build the 12-week project plan with its decision gates and risk register. The market research, the 15 customer interviews across 275 feddan and the package and break-even model behind the 250K EGP pilot ask were the team’s work.",
+        "Sonbol is a service venture my four-person team developed in the DEPI entrepreneurship course: soil analysis through external accredited labs, agricultural engineers, engineer-approved recommendations, resold inputs and season-long follow-up for smallholder farmers in West Minya. I was the Technical Lead in the team and a member of it in the plan and the pitch: I owned the service scope, the six-gate quality pipeline and the working Next.js prototype, produced the 16-slide pitch deck and the 3-minute explainer video, and helped build the 12-week project plan with its decision gates and risk register. The market research, the 15 customer interviews across 275 feddan and the package and break-even model behind the 250K EGP pilot ask were the team’s work. The project closed in December 2026: the team presented it to the DEPI final panel on 7 December, and the planning pack now sits in the repository as six standalone artifacts in 02_Planning.",
       problem:
         "Smallholder farmers in West Minya (typically 5-10 feddan) make fertilizer and treatment decisions with little data, and their default source of advice is input sellers with a conflict of interest. Lab soil analysis exists but is hard to access and harder to trust.",
       architecture: {
@@ -432,6 +432,7 @@ export const siteConfig = {
         "Spotting the cash trap in a profitable package: the farm pays 92,700 while the supplier is paid 66,000 first",
         "Cutting the product to four validated services so a working demo existed on pitch day",
         "Keeping the pitch honest: 15 interviews recorded as interest, with every price and margin labeled as an assumption",
+        "Splitting the plan into six standalone artifacts, which surfaced three contradictions a single document had hidden",
       ],
       metrics: [
         { value: "15 / 275", label: "Customer interviews and feddan covered in field validation" },
